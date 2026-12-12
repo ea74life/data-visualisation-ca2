@@ -1,0 +1,95 @@
+.profile-img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 50%;
+    border: 4px solid #0dcaf0;
+    max-width: 100%;
+}
+/* Dark Mode Styling */
+[data-bs-theme="dark"] .bg-light {
+    background-color: #1e293b !important;
+}
+
+[data-bs-theme="dark"] .card {
+    background-color: #263449;
+    color: #ffffff;
+}
+
+[data-bs-theme="dark"] .text-primary {
+    color: #60a5fa !important;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+/* Typography */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+/* Section Headings */
+section h2 {
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Button Styling */
+.btn {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Navigation Styling */
+.nav-link {
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #0dcaf0 !important;
+}
+
+/* Footer Styling */
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card, .btn, .nav-link {
+        transition: none;
+    }
+
+    .card:hover, .btn:hover {
+        transform: none;
+    }
+}
